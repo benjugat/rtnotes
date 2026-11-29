@@ -176,3 +176,4 @@ nav:
       - Other Techniques:
           - malware/techniques/minidump.md
           - malware/techniques/playing-with-tokens.md
+          - malware/techniques/fileless-lateral-movement.md
