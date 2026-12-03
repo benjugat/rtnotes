@@ -25,6 +25,18 @@ Get-SQLInstanceScanUDP
 
 It is also important to search domain groups that sounds like they may have access to database instances for example `SQLAdmins`, `MSSQLAdmin`, etc...
 
+A more discret way to find mssql instances:
+
+```
+setspn -T corp.io -Q MSSQLSvc/*
+```
+
+It is also possible with `GetUsersSPN.ps1` -> [https://github.com/nidem/kerberoast/blob/master/GetUserSPNs.ps1](https://github.com/nidem/kerberoast/blob/master/GetUserSPNs.ps1)
+
+```
+.\GetUserSPNs.ps1
+```
+
 ## Gather Information
 
 With `Get-SQLServerInfo` we can get more information about the instance.
