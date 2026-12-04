@@ -177,4 +177,4 @@ nav:
           - malware/techniques/minidump.md
           - malware/techniques/playing-with-tokens.md
           - malware/techniques/fileless-lateral-movement.md
-          - malware/techniques/mssql-connection.md
+          - malware/techniques/mssql-attacks.md
