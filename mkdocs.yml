@@ -111,6 +111,7 @@ nav:
       - red-team/introduction.md
       - red-team/opsec-infrastructure.md
       - red-team/c2-cobaltstrike.md
+      - red-team/c2-meterpreter.md
       - red-team/host-reconnaissance.md
       - red-team/host-persistence.md
       - red-team/host-privilege-escalation.md

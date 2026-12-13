@@ -3,6 +3,8 @@ title: C2 - Cobalt Strike
 description: "Red Teamers and penetration testers use Cobalt Strike to demonstrate the risk of a breach and evaluate mature security programs."
 ---
 
+# C2 - Cobalt Strike
+
 **Cobalt Strike** was one of the first public red team command and control frameworks.
 
 Red Teamers and penetration testers use Cobalt Strike to demonstrate the risk of a breach and evaluate mature security programs.

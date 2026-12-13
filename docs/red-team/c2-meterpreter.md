@@ -1,4 +1,4 @@
-# Meterpreter C2
+# C2 - Meterpreter
 
 ## Modules
 
